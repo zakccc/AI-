@@ -51,7 +51,19 @@ export type AnalyzeResponse = {
   message: string;
 };
 
-const API_BASE = (import.meta.env.VITE_API_BASE as string | undefined) || "";
+const params = new URLSearchParams(window.location.search);
+const runtimeApi =
+  params.get("api") ||
+  window.localStorage.getItem("VITE_API_BASE") ||
+  "";
+const API_BASE =
+  runtimeApi ||
+  (import.meta.env.VITE_API_BASE as string | undefined) ||
+  "";
+
+export function setRuntimeApiBase(url: string) {
+  window.localStorage.setItem("VITE_API_BASE", url.replace(/\/$/, ""));
+}
 
 function formatApiError(detail: unknown, fallback: string): string {
   if (typeof detail === "string") return detail;

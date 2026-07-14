@@ -30,12 +30,10 @@ jobs:
           cache-dependency-path: frontend/package-lock.json
       - name: Install & build
         env:
-          # 改为你的仓库名，例如 /AI-Resume-Analyzer/
-          VITE_BASE: /
-          # 改为已部署的后端地址，例如 https://your-api.onrender.com
+          VITE_BASE: /AI-/
           VITE_API_BASE: ${{ vars.VITE_API_BASE }}
         run: |
-          npm install
+          npm ci
           npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
