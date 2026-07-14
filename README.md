@@ -2,6 +2,18 @@
 
 基于 FastAPI + React 的智能简历分析系统，覆盖需求文档中的全部必选模块，并实现 AI 精评分、Redis/内存缓存等加分项。
 
+## 在线验收地址
+
+详细说明见 [DEPLOY.md](./DEPLOY.md)。
+
+| 用途 | 地址 |
+|------|------|
+| **完整系统（推荐验收）** | https://blogging-boot-select-allocation.trycloudflare.com |
+| GitHub Pages 前端 | https://zakccc.github.io/AI-/ |
+| 代码仓库 | https://github.com/zakccc/AI- |
+
+> GitHub Pages 需在仓库 **Settings → Pages** 中选择 Source 为 `gh-pages` / root（若尚未开启）。长期稳定托管可用 Render Blueprint：见 `DEPLOY.md`。
+
 ## 功能对照
 
 | 模块 | 实现 |
